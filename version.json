@@ -1,7 +1,7 @@
 {
-	"version": "0.6.0",
+	"version": "0.7.0",
 	"motor": 1,
-	"archivo": "mandadero-0.6.0.pck",
-	"sha256": "145cd12679bf4cff0accd17b89b1c8dc9b236b28e984cfc86a96bad5df34497d",
-	"novedades": "Bájate de la moto con V, camina, entra a tiendas, al restaurante y a la iglesia, y platica con los vecinos. Clientes que contestan distinto, se enojan y te cuelgan. Felicidad, hambre que te pone de malas, taller en el pueblo, menús nuevos y tecla B para comprar."
+	"archivo": "mandadero-0.7.0.pck",
+	"sha256": "a6d85d40f99f7eb5f1bec96568912f463250f2225b368e9ff283d288e864a8d8",
+	"novedades": "Carros y motos en las calles, choques y ladrones, tiendas distintas por dentro, 12 clientes nuevos, tu casa, gimnasio, billar, pareja, ropa y muchas más pláticas"
 }
