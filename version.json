@@ -1,7 +1,7 @@
 {
-	"version": "0.7.5",
+	"version": "0.8.0",
 	"motor": 1,
-	"archivo": "mandadero-0.7.5.pck",
-	"sha256": "703a19df9bb6b90d3895b25a6e0ac1703ca421918d68a38d6396638a8e18f66d",
-	"novedades": "Los avisos importantes ahora salen abajo a la izquierda, más chicos, en rojo con amarillo."
+	"archivo": "mandadero-0.8.0.pck",
+	"sha256": "baf486c4e826ac9c238f05133f419364fed413e33b85507aecd1287d8523dd46",
+	"novedades": "¡Ya puedes comprar tu carro! Está en venta junto al taller por 8,000. Súbete con V, busca en el mapa a la gente que pide pasaje, llévala a donde va y te paga con propina si manejas con cuidado."
 }
