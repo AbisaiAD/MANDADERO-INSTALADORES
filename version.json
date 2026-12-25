@@ -1,7 +1,7 @@
 {
-	"version": "0.7.3",
+	"version": "0.7.4",
 	"motor": 1,
-	"archivo": "mandadero-0.7.3.pck",
-	"sha256": "d850d3becbfd0b199fda037b936d6c72c944e0bf9a47507b0aaf8398408df03d",
-	"novedades": "Menú de desarrollador con F10: dinero infinito, barras llenas, sin policía ni ladrones y todo desbloqueado. Puedes regresar a tu partida normal."
+	"archivo": "mandadero-0.7.4.pck",
+	"sha256": "93588b6c3a9753fda8e2c1470dcee5cdbc54e937c3c45825d6ed96581c35dcf5",
+	"novedades": "La cadena ya no se afloja sola y el taller la arregla. Avisos grandes de hambre, sed, sueño y gasolina. Ver la tele sube el ánimo y ya te sientas y te acuestas con animación. Las flechas del piso se apagan con X. Comida, agua y gasolina duran más. El carro baja a 8,000."
 }
