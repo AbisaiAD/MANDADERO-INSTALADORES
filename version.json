@@ -1,7 +1,7 @@
 {
-  "version": "0.8.4",
+  "version": "0.8.5",
   "motor": 1,
-  "archivo": "mandadero-0.8.4.pck",
-  "sha256": "10a3a643da88656a5aaebd14ed441367c9dd81d7661946617b36e2b4b3ed6613",
-  "novedades": "Personajes más redondeados, pasos según el suelo y animación al mirar el teléfono. Elige respuestas con el ratón y pide chistes al azar. Tus mensajes influyen en la relación con los cinco contactos."
+  "archivo": "mandadero-0.8.5.pck",
+  "sha256": "3a73c3a8471c898c6412ef80a98ad614ad6fcdb6535bf29fbb7966ee7dd2ab2a",
+  "novedades": "Menú de conversación compacto a la derecha, con botones más discretos. Los chistes largos se ajustan al panel. Al alejarte del personaje, la plática se cierra sola."
 }
