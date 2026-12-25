@@ -1,7 +1,7 @@
 {
-	"version": "0.7.0",
+	"version": "0.7.1",
 	"motor": 1,
-	"archivo": "mandadero-0.7.0.pck",
-	"sha256": "a6d85d40f99f7eb5f1bec96568912f463250f2225b368e9ff283d288e864a8d8",
-	"novedades": "Carros y motos en las calles, choques y ladrones, tiendas distintas por dentro, 12 clientes nuevos, tu casa, gimnasio, billar, pareja, ropa y muchas más pláticas"
+	"archivo": "mandadero-0.7.1.pck",
+	"sha256": "1f4e5f3d70c27b5894fcfd157bd5ef25fd2dfc76c0a7e396f0dc8ec156e524c7",
+	"novedades": "Los ladrones te persiguen y te asaltan de verdad, a pie y en moto. Tablero, llamadas y mapa más chicos y con tamaño a tu gusto. Puedes cambiar las teclas. Chocar daña la moto y se repara en el taller. Las reglas explican cómo subir el ánimo."
 }
