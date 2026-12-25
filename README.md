@@ -6,9 +6,11 @@ Simulador de mandadero en moto por un pueblo.
 
 Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Actualización 0.8.5
+## Actualización 0.8.6
 
-Si ya juegas en la 0.8.2, 0.8.3 o 0.8.4, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+Si ya juegas en una versión entre la 0.8.2 y la 0.8.5, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+
+Se corrigió el retroceso al volver a subir después de un choque. Cada moto incluye unas pinzas y una llanta de repuesto. Si se poncha, detente y pulsa **R** junto a la moto o desde el asiento. El cambio se ve en primera persona. Sin repuesto tendrás que ir al Taller y Llantas Toño. Pulsa **B** para reparar la llanta y comprar otro repuesto por $40 del juego.
 
 Usa **E** para platicar con un vecino y haz clic en una respuesta del panel derecho. Si te alejas del personaje, el menú se cierra solo. Los chistes salen al azar. Con **T** puedes leer las pláticas nuevas y ver la cercanía con cada contacto. Tus respuestas y las preguntas que dejas pendientes influyen en esa relación.
 

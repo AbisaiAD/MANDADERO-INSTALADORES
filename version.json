@@ -1,7 +1,7 @@
 {
-  "version": "0.8.5",
+  "version": "0.8.6",
   "motor": 1,
-  "archivo": "mandadero-0.8.5.pck",
-  "sha256": "3a73c3a8471c898c6412ef80a98ad614ad6fcdb6535bf29fbb7966ee7dd2ab2a",
-  "novedades": "Menú de conversación compacto a la derecha, con botones más discretos. Los chistes largos se ajustan al panel. Al alejarte del personaje, la plática se cierra sola."
+  "archivo": "mandadero-0.8.6.pck",
+  "sha256": "8977d52712a770ba54c9db8df2b9156df2899996279ff8bcda69c7a891cc6382",
+  "novedades": "Corregido el retroceso al volver a subir tras chocar. Cada moto trae pinzas y un repuesto. Pulsa R para cambiar la llanta en primera persona. Compra otro repuesto por $40 en el taller de Toño."
 }
