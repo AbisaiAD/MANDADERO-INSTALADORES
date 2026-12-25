@@ -1,7 +1,7 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "motor": 1,
-  "archivo": "mandadero-0.8.2.pck",
-  "sha256": "ccba5a36d1a5b4a0f886f14a7590dfb85c58bc0cd4e6161932e0c8cc8303b8f0",
-  "novedades": "Personaliza tu personaje y compra tres motos nuevas en el garaje de tu casa. Manos al volante, teléfono en mano, fachadas con más detalles y motores distintos. Nuevos chistes y pasajeros que protestan si manejas mal. Incluye lenguaje fuerte y doble sentido."
+  "archivo": "mandadero-0.8.3.pck",
+  "sha256": "b6e18293320ee6c270ecb857418b4e8c2329e5e409ec774ec61f26381ba6221e",
+  "novedades": "Prueba del actualizador. Al reiniciar verás v0.8.3 en el menú de inicio. La partida y la jugabilidad se mantienen iguales."
 }
