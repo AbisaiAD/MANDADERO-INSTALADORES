@@ -6,9 +6,13 @@ Simulador de mandadero en moto por un pueblo.
 
 Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Actualización 0.8.6
+## Actualización 0.8.7
 
-Si ya juegas en una versión entre la 0.8.2 y la 0.8.5, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+Si ya juegas en una versión entre la 0.8.2 y la 0.8.6, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+
+Elige **Ver llegada** para ver la mudanza sin cambiar tu partida. Al comenzar de cero traes $3,000 y te quedan $500 tras pagar renta, luz y agua. **Esc** salta la escena.
+
+Cada día hay tres objetos en las banquetas. Recógelos con **E** y busca el diamante de **Empeños** junto a La Pasadita. Usa **E** frente a la puerta para vender, regatear o conservar la pieza. Si se afloja la cadena, detente y pulsa **R** para ajustarla en primera persona.
 
 Se corrigió el retroceso al volver a subir después de un choque. Cada moto incluye unas pinzas y una llanta de repuesto. Si se poncha, detente y pulsa **R** junto a la moto o desde el asiento. El cambio se ve en primera persona. Sin repuesto tendrás que ir al Taller y Llantas Toño. Pulsa **B** para reparar la llanta y comprar otro repuesto por $40 del juego.
 

@@ -1,7 +1,7 @@
 {
-  "version": "0.8.6",
+  "version": "0.8.7",
   "motor": 1,
-  "archivo": "mandadero-0.8.6.pck",
-  "sha256": "8977d52712a770ba54c9db8df2b9156df2899996279ff8bcda69c7a891cc6382",
-  "novedades": "Corregido el retroceso al volver a subir tras chocar. Cada moto trae pinzas y un repuesto. Pulsa R para cambiar la llanta en primera persona. Compra otro repuesto por $40 en el taller de Toño."
+  "archivo": "mandadero-0.8.7.pck",
+  "sha256": "596868ca1f44bc6a1b6c1e938a58d408d295d1a8be5028bcbc69ae98506ea6a5",
+  "novedades": "Ver llegada reproduce tu mudanza sin tocar la partida. Busca objetos a pie con E, negocia en Empeños junto a La Pasadita y ajusta la cadena en primera persona con R."
 }
