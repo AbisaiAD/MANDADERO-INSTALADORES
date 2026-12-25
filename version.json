@@ -1,7 +1,7 @@
 {
-	"version": "0.7.2",
+	"version": "0.7.3",
 	"motor": 1,
-	"archivo": "mandadero-0.7.2.pck",
-	"sha256": "0a39deb9d8896125a35027ba02679fc5859fe0bc8394c7fc82a08ba72723ce06",
-	"novedades": "Mandados largos de tres o cuatro tiendas que pagan muy bien. Gente bondadosa que te llama más seguido y a veces te regala un extra. Cada entrega paga más y ves cuánto antes de contestar."
+	"archivo": "mandadero-0.7.3.pck",
+	"sha256": "d850d3becbfd0b199fda037b936d6c72c944e0bf9a47507b0aaf8398408df03d",
+	"novedades": "Menú de desarrollador con F10: dinero infinito, barras llenas, sin policía ni ladrones y todo desbloqueado. Puedes regresar a tu partida normal."
 }
