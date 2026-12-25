@@ -1,7 +1,7 @@
 {
-	"version": "0.4.0",
+	"version": "0.5.0",
 	"motor": 1,
-	"archivo": "mandadero-0.4.0.pck",
-	"sha256": "06430a971cf4e7a990f9decfaf67947b5df8f13038fff11e024fd44d0ba01604",
-	"novedades": "Pueblo nuevo, noche, mapa con logos y ruta corta."
+	"archivo": "mandadero-0.5.0.pck",
+	"sha256": "5746781f1e305cc37c25804b9d6e00232fd8995d14d7116e48fd3cfad0cd8f02",
+	"novedades": "Los clientes te hablan cuando contestas, tú eliges qué responder, y el pueblo ya suena: gente, puestos, perros y campanas."
 }
