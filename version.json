@@ -1,7 +1,7 @@
 {
-	"version": "0.5.0",
+	"version": "0.6.0",
 	"motor": 1,
-	"archivo": "mandadero-0.5.0.pck",
-	"sha256": "5746781f1e305cc37c25804b9d6e00232fd8995d14d7116e48fd3cfad0cd8f02",
-	"novedades": "Los clientes te hablan cuando contestas, tú eliges qué responder, y el pueblo ya suena: gente, puestos, perros y campanas."
+	"archivo": "mandadero-0.6.0.pck",
+	"sha256": "145cd12679bf4cff0accd17b89b1c8dc9b236b28e984cfc86a96bad5df34497d",
+	"novedades": "Bájate de la moto con V, camina, entra a tiendas, al restaurante y a la iglesia, y platica con los vecinos. Clientes que contestan distinto, se enojan y te cuelgan. Felicidad, hambre que te pone de malas, taller en el pueblo, menús nuevos y tecla B para comprar."
 }
