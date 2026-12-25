@@ -6,7 +6,13 @@ Simulador de mandadero en moto por un pueblo.
 
 Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Versión 0.8.2
+## Actualización 0.8.4
+
+Si ya juegas en la 0.8.2 o la 0.8.3, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+
+Usa **E** para platicar con un vecino y haz clic en una respuesta del panel derecho. Los chistes salen al azar. Con **T** puedes leer las pláticas nuevas y ver la cercanía con cada contacto. Tus respuestas y las preguntas que dejas pendientes influyen en esa relación.
+
+## Instalación base 0.8.2
 
 Si usas la prueba 0.8.1, descarga el ZIP y extráelo en otra carpeta. Tus partidas de prueba y normales se mantienen separadas. Si tienes ambas, puedes cambiar de partida desde el inicio.
 

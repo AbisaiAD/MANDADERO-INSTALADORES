@@ -1,7 +1,7 @@
 {
-  "version": "0.8.3",
+  "version": "0.8.4",
   "motor": 1,
-  "archivo": "mandadero-0.8.3.pck",
-  "sha256": "b6e18293320ee6c270ecb857418b4e8c2329e5e409ec774ec61f26381ba6221e",
-  "novedades": "Prueba del actualizador. Al reiniciar verás v0.8.3 en el menú de inicio. La partida y la jugabilidad se mantienen iguales."
+  "archivo": "mandadero-0.8.4.pck",
+  "sha256": "10a3a643da88656a5aaebd14ed441367c9dd81d7661946617b36e2b4b3ed6613",
+  "novedades": "Personajes más redondeados, pasos según el suelo y animación al mirar el teléfono. Elige respuestas con el ratón y pide chistes al azar. Tus mensajes influyen en la relación con los cinco contactos."
 }
