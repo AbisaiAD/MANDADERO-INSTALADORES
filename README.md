@@ -6,9 +6,17 @@ Simulador de mandadero en moto por un pueblo.
 
 Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Actualización 0.8.8
+## Actualización 0.8.9
 
-Si ya juegas en una versión entre la 0.8.2 y la 0.8.7, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+Si ya juegas en una versión entre la 0.8.2 y la 0.8.8, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+
+- **Mandados.** Detente, baja con **V**, entra con **B** y pulsa **E** frente al mostrador de la izquierda. Los pedidos ya están pagados. Tienes 15 segundos extra por tienda.
+- **Comida y energía.** Con **1** eliges qué comer de la mochila y con **2** qué beber. En la cocina puedes elegir una cena gratis al día. Desde las seis de la tarde la energía baja un 45 % más despacio.
+- **Empeños.** Entra junto a La Pasadita, acércate a don Lalo y pulsa **E**. La venta muestra el objeto y el pago en efectivo.
+- **Asaltos.** Si decides defenderte, acierta dos de tres esquivas con **A**, **D**, las flechas o el ratón. El gimnasio da más tiempo. Si ganas, le quitas entre $45 y $120 al ladrón. Si pierdes, quedas inconsciente y pierdes el 60 % de tu dinero, hasta $850. Rendirte cuesta el 35 %, hasta $500.
+- **Estudio de voces.** El menú de inicio permite grabar las 11 frases del ladrón y del protagonista. Elige el micrófono y pulsa **Grabar**. Puedes escuchar el resultado antes de guardar tu toma. Las grabaciones del estudio se guardan localmente en WAV y no se envían a GitHub. Puedes recuperar la voz incluida con el juego desde el estudio.
+
+## Bosque de los Silbidos en 0.8.8
 
 Busca el pino al norte, rumbo a San Jacinto. Baja del vehículo y pulsa **E** bajo el letrero del Bosque de los Silbidos. Explora los senderos, habla con la Vidente y el Velador y decide si quieres enfrentarte al Silbador. El tiempo del pueblo se detiene mientras recorres el bosque. **Esc** cierra el diálogo, salta la escena o te devuelve al pueblo durante la exploración.
 
@@ -18,7 +26,7 @@ Si desafías al Silbador, Marisol pide $1,000 prestados para rescatarte. El pré
 
 Elige **Ver llegada** para ver la mudanza sin cambiar tu partida. Al comenzar de cero traes $3,000 y te quedan $500 tras pagar renta, luz y agua. **Esc** salta la escena.
 
-Cada día hay tres objetos en las banquetas. Recógelos con **E** y busca el diamante de **Empeños** junto a La Pasadita. Usa **E** frente a la puerta para vender, regatear o conservar la pieza. Si se afloja la cadena, detente y pulsa **R** para ajustarla en primera persona.
+Cada día hay tres objetos en las banquetas. Recógelos con **E** y busca el diamante de **Empeños** junto a La Pasadita. Usa **E** en el mostrador para vender, regatear o conservar la pieza. Si se afloja la cadena, detente y pulsa **R** para ajustarla en primera persona.
 
 Se corrigió el retroceso al volver a subir después de un choque. Cada moto incluye unas pinzas y una llanta de repuesto. Si se poncha, detente y pulsa **R** junto a la moto o desde el asiento. El cambio se ve en primera persona. Sin repuesto tendrás que ir al Taller y Llantas Toño. Pulsa **B** para reparar la llanta y comprar otro repuesto por $40 del juego.
 

@@ -1,7 +1,7 @@
 {
-  "version": "0.8.8",
+  "version": "0.8.9",
   "motor": 1,
-  "archivo": "mandadero-0.8.8.pck",
-  "sha256": "5d7ba5a91d11f1b63216c63f4fe06aea80d8b08f21b16cc5f12772ad1e274878",
-  "novedades": "Bosque de los Silbidos. Entra a pie con E al norte rumbo a San Jacinto. Encuentra pistas y decide si desafías al Silbador. Si Marisol pide prestado, puedes abonar desde Pausa o con ella en casa."
+  "archivo": "mandadero-0.8.9.pck",
+  "sha256": "f9f34cc1218a6eaac04de824d7fd30c06768dbc7130262a4679e9e1e33915077",
+  "novedades": "11 voces grabadas y Estudio de voces. Recoge los pedidos gratis dentro de cada tienda. Elige tu comida, vende en Empeños y defiéndete de los asaltos. Más energía al anochecer."
 }
