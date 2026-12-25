@@ -6,9 +6,15 @@ Simulador de mandadero en moto por un pueblo.
 
 Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Actualización 0.8.7
+## Actualización 0.8.8
 
-Si ya juegas en una versión entre la 0.8.2 y la 0.8.6, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+Si ya juegas en una versión entre la 0.8.2 y la 0.8.7, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+
+Busca el pino al norte, rumbo a San Jacinto. Baja del vehículo y pulsa **E** bajo el letrero del Bosque de los Silbidos. Explora los senderos, habla con la Vidente y el Velador y decide si quieres enfrentarte al Silbador. El tiempo del pueblo se detiene mientras recorres el bosque. **Esc** cierra el diálogo, salta la escena o te devuelve al pueblo durante la exploración.
+
+Si desafías al Silbador, Marisol pide $1,000 prestados para rescatarte. El préstamo no genera intereses. Puedes hacer abonos desde **Pausa** o al hablar con ella en casa. Los pagos reducen su estrés y recuperan tu ánimo. Vuelve al bosque a buscar pruebas. Las pistas y el saldo se guardan con la partida al terminar el día.
+
+## Llegada y exploración en 0.8.7
 
 Elige **Ver llegada** para ver la mudanza sin cambiar tu partida. Al comenzar de cero traes $3,000 y te quedan $500 tras pagar renta, luz y agua. **Esc** salta la escena.
 
