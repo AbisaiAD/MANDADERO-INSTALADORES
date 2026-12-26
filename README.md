@@ -6,9 +6,15 @@ Simulador de mandadero en moto por un pueblo.
 
 Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Actualización 0.8.9
+## Actualización 0.8.10
 
-Si ya juegas en una versión entre la 0.8.2 y la 0.8.8, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+Si ya juegas en una versión entre la 0.8.2 y la 0.8.9, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+
+- **Pruebas de asalto.** Pulsa **F10** durante la partida y elige **Que me siga un ladrón** para iniciar una persecución incluso de día. Si vas en moto a más de 4 m/s, el ladrón también sale en moto.
+- **Repetir persecución.** Actívalo en **F10** para que aparezca otro ladrón siete segundos después de que se retire el anterior. Espera a que estés en la calle y sin patrulla. Desactívalo en el mismo menú para detener las repeticiones. Se apaga al cerrar el juego. Los asaltos de prueba sí afectan tu saldo.
+- **Pelea.** Elige **Defenderte** y acierta dos esquivas. Ahora los personajes levantan la guardia, flexionan las piernas, giran el torso y contraatacan con los puños. Hay sonidos distintos para la esquiva, el impacto y la caída.
+
+## Novedades de 0.8.9
 
 - **Mandados.** Detente, baja con **V**, entra con **B** y pulsa **E** frente al mostrador de la izquierda. Los pedidos ya están pagados. Tienes 15 segundos extra por tienda.
 - **Comida y energía.** Con **1** eliges qué comer de la mochila y con **2** qué beber. En la cocina puedes elegir una cena gratis al día. Desde las seis de la tarde la energía baja un 45 % más despacio.

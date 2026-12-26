@@ -1,7 +1,7 @@
 {
-  "version": "0.8.9",
+  "version": "0.8.10",
   "motor": 1,
-  "archivo": "mandadero-0.8.9.pck",
-  "sha256": "f9f34cc1218a6eaac04de824d7fd30c06768dbc7130262a4679e9e1e33915077",
-  "novedades": "11 voces grabadas y Estudio de voces. Recoge los pedidos gratis dentro de cada tienda. Elige tu comida, vende en Empeños y defiéndete de los asaltos. Más energía al anochecer."
+  "archivo": "mandadero-0.8.10.pck",
+  "sha256": "b6c3b25a0104be63a3fb77906791c7cb0bbfc73e0a62541faff3ef1c18ac5a40",
+  "novedades": "Nueva pelea con guardia, esquivas, contraataques y caídas. Pulsa F10 durante la partida para que te siga un ladrón una vez o repetir la persecución automáticamente."
 }
