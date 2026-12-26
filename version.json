@@ -1,7 +1,7 @@
 {
-  "version": "0.8.10",
+  "version": "0.8.11",
   "motor": 1,
-  "archivo": "mandadero-0.8.10.pck",
-  "sha256": "b6c3b25a0104be63a3fb77906791c7cb0bbfc73e0a62541faff3ef1c18ac5a40",
-  "novedades": "Nueva pelea con guardia, esquivas, contraataques y caídas. Pulsa F10 durante la partida para que te siga un ladrón una vez o repetir la persecución automáticamente."
+  "archivo": "mandadero-0.8.11.pck",
+  "sha256": "b36aa17f1a6556b956421a72cb76a0f86e47fe340ab7420977bdc9a9c7012c30",
+  "novedades": "El ladrón comprueba que tenga sitio para aparecer y un camino libre hacia ti. Busca rodear obstáculos y ya no te asalta a través de paredes."
 }

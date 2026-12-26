@@ -6,9 +6,13 @@ Simulador de mandadero en moto por un pueblo.
 
 Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Actualización 0.8.10
+## Actualización 0.8.11
 
-Si ya juegas en una versión entre la 0.8.2 y la 0.8.9, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+Si ya juegas en una versión entre la 0.8.2 y la 0.8.10, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+
+El ladrón comprueba que haya espacio para aparecer y un camino libre hacia ti, tanto en los asaltos normales como en las pruebas de F10. Si se atasca, busca rodear el obstáculo. Una pared entre ustedes impide que te asalte.
+
+## Novedades de 0.8.10
 
 - **Pruebas de asalto.** Pulsa **F10** durante la partida y elige **Que me siga un ladrón** para iniciar una persecución incluso de día. Si vas en moto a más de 4 m/s, el ladrón también sale en moto.
 - **Repetir persecución.** Actívalo en **F10** para que aparezca otro ladrón siete segundos después de que se retire el anterior. Espera a que estés en la calle y sin patrulla. Desactívalo en el mismo menú para detener las repeticiones. Se apaga al cerrar el juego. Los asaltos de prueba sí afectan tu saldo.
