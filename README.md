@@ -6,9 +6,15 @@ Simulador de mandadero en moto por un pueblo.
 
 Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Actualización 0.8.11
+## Actualización 0.8.12
 
-Si ya juegas en una versión entre la 0.8.2 y la 0.8.10, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+Si ya juegas en una versión entre la 0.8.2 y la 0.8.11, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+
+- Pulsa **Esc → Guardar y volver al menú principal** para salir de la jornada sin cerrar el juego. También puedes volver desde el resumen al terminar el día. **Cerrar el juego** queda en la portada.
+- En **Mis partidas** hay tres espacios con día, hora, dinero y reputación. El primero conserva tu partida anterior. Usa **Empezar** en un espacio libre para jugar otra historia. Reiniciar el espacio actual requiere confirmación.
+- Si guardas desde la pausa, **Continuar** conserva la hora, los pedidos, los mensajes y la ubicación. Los vehículos vuelven detenidos y las persecuciones no se guardan. El autoguardado al terminar el día sigue funcionando.
+
+## Novedades de 0.8.11
 
 El ladrón comprueba que haya espacio para aparecer y un camino libre hacia ti, tanto en los asaltos normales como en las pruebas de F10. Si se atasca, busca rodear el obstáculo. Una pared entre ustedes impide que te asalte.
 

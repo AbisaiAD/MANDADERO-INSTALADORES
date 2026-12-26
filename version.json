@@ -1,7 +1,7 @@
 {
-  "version": "0.8.11",
+  "version": "0.8.12",
   "motor": 1,
-  "archivo": "mandadero-0.8.11.pck",
-  "sha256": "b36aa17f1a6556b956421a72cb76a0f86e47fe340ab7420977bdc9a9c7012c30",
-  "novedades": "El ladrón comprueba que tenga sitio para aparecer y un camino libre hacia ti. Busca rodear obstáculos y ya no te asalta a través de paredes."
+  "archivo": "mandadero-0.8.12.pck",
+  "sha256": "a67d34a2b131765d495fa976a0bf7d4d39a03385bde6e2364b2861215abad917",
+  "novedades": "Pulsa Esc y elige Guardar y volver al menú principal. En Mis partidas puedes retomar tu jornada o empezar otra en uno de tres espacios. Incluye la corrección de los ladrones de la 0.8.11."
 }
