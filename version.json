@@ -1,7 +1,7 @@
 {
-  "version": "0.8.12",
+  "version": "0.8.13",
   "motor": 1,
-  "archivo": "mandadero-0.8.12.pck",
-  "sha256": "a67d34a2b131765d495fa976a0bf7d4d39a03385bde6e2364b2861215abad917",
-  "novedades": "Pulsa Esc y elige Guardar y volver al menú principal. En Mis partidas puedes retomar tu jornada o empezar otra en uno de tres espacios. Incluye la corrección de los ladrones de la 0.8.11."
+  "archivo": "rapid-delivery-0.8.13.pck",
+  "sha256": "be792c58d5a12d8deac30fd4d89ada7a9c4cea8131f0d1c6b258ba373280fea5",
+  "novedades": "Mandadero ahora se llama Rapid Delivery. Nueva portada, logotipo y pantallas de carga. Conserva tus partidas y sigue actualizando desde el menú."
 }

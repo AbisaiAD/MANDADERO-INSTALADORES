@@ -1,14 +1,16 @@
-# Mandadero
+# Rapid Delivery
 
-Simulador de mandadero en moto por un pueblo.
+Simulador de reparto en moto por un pueblo.
 
-**[Descargar para Windows](https://github.com/AbisaiAD/MANDADERO-INSTALADORES/raw/main/Mandadero-Windows.zip)**
+**[Descargar para Windows](https://github.com/AbisaiAD/MANDADERO-INSTALADORES/raw/main/Rapid-Delivery-Windows.zip)**
 
-Descomprime el zip y abre `Mandadero.exe`. Las versiones nuevas se descargan desde el mismo juego.
+Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
-## Actualización 0.8.12
+## Actualización 0.8.13
 
-Si ya juegas en una versión entre la 0.8.2 y la 0.8.11, abre **Buscar actualizaciones** y elige **Actualizar**. La descarga completa incluye la base 0.8.2 y ofrece la actualización al abrir el juego.
+Si ya juegas desde la versión 0.8.2, pulsa **Buscar actualizaciones → Actualizar**. Se conservan tus partidas y ajustes. El ejecutable anterior puede mostrar el nombre original al arrancar. La descarga completa abre **Rapid Delivery** desde la primera pantalla.
+
+## Novedades de 0.8.12
 
 - Pulsa **Esc → Guardar y volver al menú principal** para salir de la jornada sin cerrar el juego. También puedes volver desde el resumen al terminar el día. **Cerrar el juego** queda en la portada.
 - En **Mis partidas** hay tres espacios con día, hora, dinero y reputación. El primero conserva tu partida anterior. Usa **Empezar** en un espacio libre para jugar otra historia. Reiniciar el espacio actual requiere confirmación.
