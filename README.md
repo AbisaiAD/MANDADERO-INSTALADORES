@@ -6,6 +6,10 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.15
+
+El protagonista recoge los pedidos en silencio. Se mantiene el sonido de la bolsa y la voz al entregar al cliente.
+
 ## Actualización 0.8.14
 
 La primera pantalla también dice **Rapid Delivery** al actualizar desde el juego, sin descargar otro ejecutable. Se ve a partir de la segunda vez que lo abras.

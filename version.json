@@ -1,7 +1,7 @@
 {
-  "version": "0.8.14",
+  "version": "0.8.15",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.14.pck",
-  "sha256": "f8d1cf310a842f9b988b1f2e4b05f7b1f466bef790a8303d00447f5da22aefc3",
-  "novedades": "La primera pantalla ahora también dice Rapid Delivery. Se verá la siguiente vez que abras el juego."
+  "archivo": "rapid-delivery-0.8.15.pck",
+  "sha256": "254d3e157c47659fbaaed271bcc4c44a889d1edf11e14490a8677931108fbc21",
+  "novedades": "Recoge tus pedidos en el mostrador sin que el protagonista pregunte si ya están listos. Se conserva el sonido de la bolsa."
 }
