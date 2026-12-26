@@ -6,6 +6,15 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.18
+
+- **Barrio Viejo.** Al oriente del pueblo, en el mapa con una corona. Bájate de la moto, acércate a un cholo y pulsa **E** para retarlo a los golpes. Si ganas te llevas lo que trae. Si pierdes te quita todo lo que traes, menos lo guardado para tu casa.
+- **Volver a casa.** El juego ya tiene meta. En **Cuentas** guarda dinero para tu casa en Villa del Sol, que cuesta $40,000. Al completarla, toma la carretera y regresa con tu familia. Después puedes seguir jugando.
+- **Logros.** Hay 32. Míralos desde el menú o la pausa. Al completar uno sale un aviso en la pantalla.
+- **La Lomita.** Entra a caminar a la cancha sin tener que jugar. Juega las veces que quieras al día y escoge cuánto apostar. Mientras cargas el tiro, **A** o **D** le dan efecto al balón.
+- **Carro.** Dos mejoras nuevas en el taller, que también se le notan.
+- **Imagen y sonido.** Insignias, retratos, escenas, música y efectos nuevos.
+
 ## Actualización 0.8.17
 
 - **Penales.** Ve a la cancha La Lomita, al sur del pueblo, y pulsa **E** para retar a El Güero. Hay volado, cinco tiros por lado y muerte súbita. Puedes apostar $50, $100 o $200 del dinero del juego.
