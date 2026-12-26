@@ -1,7 +1,7 @@
 {
-  "version": "0.8.16",
+  "version": "0.8.17",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.16.pck",
-  "sha256": "7e4a68eff66d789d83c7242b1fe07e13e5f027c5aaf0845153082dec9ba3fee2",
-  "novedades": "Rapid Delivery 0.8.16"
+  "archivo": "rapid-delivery-0.8.17.pck",
+  "sha256": "9643e05db27aebf10d919d877378b2e4152d2b29e43add2a035c40f906de4605",
+  "novedades": "Penales con apuestas, renta y luz, cuartos para rentar, música y gráficos nuevos"
 }

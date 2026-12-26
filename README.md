@@ -6,6 +6,14 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.17
+
+- **Penales.** Ve a la cancha La Lomita, al sur del pueblo, y pulsa **E** para retar a El Güero. Hay volado, cinco tiros por lado y muerte súbita. Puedes apostar $50, $100 o $200 del dinero del juego.
+- **Cuentas.** Cada semana llegan la renta, la luz y el agua. Se pagan en **Cuentas**, en el teléfono, o desde la pausa.
+- **Cuartos para rentar.** Compra hasta tres, escoge inquilino y cobra cada semana. A veces toca arreglar algo.
+- **Ratos tranquilos.** Hay momentos sin pedidos para comer, descansar o jugar.
+- **Imagen y sonido.** Portada, personas, perros, carro y ambiente nuevos, con música que puedes apagar en **Ajustes**.
+
 ## Actualización 0.8.15
 
 El protagonista recoge los pedidos en silencio. Se mantiene el sonido de la bolsa y la voz al entregar al cliente.
