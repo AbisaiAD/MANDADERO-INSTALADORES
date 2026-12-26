@@ -1,7 +1,7 @@
 {
-  "version": "0.8.15",
+  "version": "0.8.16",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.15.pck",
-  "sha256": "254d3e157c47659fbaaed271bcc4c44a889d1edf11e14490a8677931108fbc21",
-  "novedades": "Recoge tus pedidos en el mostrador sin que el protagonista pregunte si ya están listos. Se conserva el sonido de la bolsa."
+  "archivo": "rapid-delivery-0.8.16.pck",
+  "sha256": "7e4a68eff66d789d83c7242b1fe07e13e5f027c5aaf0845153082dec9ba3fee2",
+  "novedades": "Rapid Delivery 0.8.16"
 }
