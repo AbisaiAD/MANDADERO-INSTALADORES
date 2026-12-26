@@ -6,9 +6,13 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.14
+
+La primera pantalla también dice **Rapid Delivery** al actualizar desde el juego, sin descargar otro ejecutable. Se ve a partir de la segunda vez que lo abras.
+
 ## Actualización 0.8.13
 
-Si ya juegas desde la versión 0.8.2, pulsa **Buscar actualizaciones → Actualizar**. Se conservan tus partidas y ajustes. El ejecutable anterior puede mostrar el nombre original al arrancar. La descarga completa abre **Rapid Delivery** desde la primera pantalla.
+Si ya juegas desde la versión 0.8.2, pulsa **Buscar actualizaciones → Actualizar**. Se conservan tus partidas y ajustes.
 
 ## Novedades de 0.8.12
 
