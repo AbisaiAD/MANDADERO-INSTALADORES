@@ -1,7 +1,7 @@
 {
-  "version": "0.8.18",
+  "version": "0.8.19",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.18.pck",
-  "sha256": "16a2583fe9c7536bf747750a76b96fa5c0d9da6360addd186fdda14077f72780",
-  "novedades": "Barrio Viejo con peleas, volver a casa como meta, 32 logros, La Lomita libre y gráficos nuevos"
+  "archivo": "rapid-delivery-0.8.19.pck",
+  "sha256": "0e7e7e6d01e40641f7641b3d06bfd72e9f0f6720ed31629c32ffe6c1feafc62e",
+  "novedades": "Ya puedes irte a Villa del Sol en moto, en carro o a pie, y en las peleas nadie atraviesa paredes ni público"
 }

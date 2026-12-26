@@ -6,6 +6,11 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.19
+
+- **Volver a casa.** Ya puedes irte a Villa del Sol en la moto, en el carro o a pie. Párate en la salida, pulsa **E** y contesta que sí. Si te falta entregar un pedido u otra cosa, el juego te dice qué es.
+- **Peleas en Barrio Viejo.** Nadie atraviesa las paredes, ni al caer. El público rodea la pelea, se ve completo y ya no se puede atravesar.
+
 ## Actualización 0.8.18
 
 - **Barrio Viejo.** Al oriente del pueblo, en el mapa con una corona. Bájate de la moto, acércate a un cholo y pulsa **E** para retarlo a los golpes. Si ganas te llevas lo que trae. Si pierdes te quita todo lo que traes, menos lo guardado para tu casa.
