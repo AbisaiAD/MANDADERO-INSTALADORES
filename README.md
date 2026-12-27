@@ -6,6 +6,12 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.20
+
+- **Casa de Fernando.** Al sur del pueblo. Tiene cochera, patio con asador y una sala para ver la tele.
+- **Póker.** Siéntate a la mesa con Fernando, José, Alberto, Lorenzo y Ernesto. Es Texas Hold'em con dinero del juego: tú escoges la mesa y con cuánto entras. Pulsa **H** para ver las reglas.
+- **Gorras y sombreros.** Ya no flotan sobre la cabeza.
+
 ## Actualización 0.8.19
 
 - **Volver a casa.** Ya puedes irte a Villa del Sol en la moto, en el carro o a pie. Párate en la salida, pulsa **E** y contesta que sí. Si te falta entregar un pedido u otra cosa, el juego te dice qué es.
