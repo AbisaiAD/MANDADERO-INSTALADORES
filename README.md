@@ -6,6 +6,15 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.21
+
+- **Juan Loco.** Le da vueltas a la plazuela gritando locuras. Platica con él, dale tu número y espera su llamada: es la misión Buen Samaritano.
+- **Linduras.** Anda afuera del billar. Te invita a tirar con la resortera en el parque Los Mezquites y a comer a su casa: es la misión Tiro al Blanco 1.
+- **Misiones.** Menú nuevo en la pausa, con lo que tienes en curso y lo que ya cumpliste.
+- **Primera persona.** Con **C** juegas con los ojos del repartidor en la moto, en el carro, a pie y adentro de los locales. También se cambia en **Ajustes**.
+- **Dinero.** La casa en Villa del Sol cuesta $250,000. Quien ya la compró la conserva. El Güero trae $2,000 al día para apostar en los penales.
+- **Imagen y sonido.** Manos, tablero de la moto, cabina del carro, teléfono, voces y efectos nuevos.
+
 ## Actualización 0.8.20
 
 - **Casa de Fernando.** Al sur del pueblo. Tiene cochera, patio con asador y una sala para ver la tele.
