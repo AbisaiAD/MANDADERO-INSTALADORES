@@ -1,7 +1,7 @@
 {
-  "version": "0.8.22",
+  "version": "0.8.23",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.22.pck",
-  "sha256": "41bada3fad6ba6b17978d1675636d96db1ed1863c9e2fa5ce14f93d4a4a6b9ec",
-  "novedades": "El juego corre más fluido: el pueblo pesa mucho menos y se ve casi igual"
+  "archivo": "rapid-delivery-0.8.23.pck",
+  "sha256": "311d7b7a1b484871dc7f9220d07cc8b9be81e9699fe701cdcc9d7e0efe3ae379",
+  "novedades": "Personajes, vecinos y todo el pueblo se ven nuevos: casas, carros, moto, iglesia y tiendas"
 }

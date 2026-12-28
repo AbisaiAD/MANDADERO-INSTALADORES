@@ -6,6 +6,13 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.23
+
+- **Todos se ven nuevos.** Los personajes y los vecinos cambiaron por completo: caras, ropa, peinados y accesorios distintos.
+- **El pueblo también.** Árboles, palmas, casas, puertas, faroles, iglesia, kiosco, carros, tiendas y gasolinera hechos de nuevo, con orillas redondeadas.
+- **Tu moto.** Modelo nuevo, con sus mejoras.
+- **Portada nueva.** Con Juan Loco y con Linduras, que presume su iguana.
+
 ## Actualización 0.8.22
 
 - **Más fluido.** El pueblo pesa mucho menos: en una laptop con gráficos integrados pasó de 41 a 69 cuadros por segundo en gráficos altos. Se ve casi igual.
