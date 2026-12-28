@@ -1,7 +1,7 @@
 {
-  "version": "0.8.21",
+  "version": "0.8.22",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.21.pck",
-  "sha256": "47b6439ae70e0cd6747b01c52ec68b8ed4d6317401f210578fc716553b956bcc",
-  "novedades": "Conoce a Juan Loco y a Linduras, cumple sus misiones y juega en primera persona con la tecla C"
+  "archivo": "rapid-delivery-0.8.22.pck",
+  "sha256": "41bada3fad6ba6b17978d1675636d96db1ed1863c9e2fa5ce14f93d4a4a6b9ec",
+  "novedades": "El juego corre más fluido: el pueblo pesa mucho menos y se ve casi igual"
 }

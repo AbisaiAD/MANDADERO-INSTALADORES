@@ -6,6 +6,11 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.22
+
+- **Más fluido.** El pueblo pesa mucho menos: en una laptop con gráficos integrados pasó de 41 a 69 cuadros por segundo en gráficos altos. Se ve casi igual.
+- **Mapa chico.** Ya no vuelve a dibujar todas las calles a cada rato.
+
 ## Actualización 0.8.21
 
 - **Juan Loco.** Le da vueltas a la plazuela gritando locuras. Platica con él, dale tu número y espera su llamada: es la misión Buen Samaritano.
