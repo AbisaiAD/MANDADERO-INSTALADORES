@@ -1,7 +1,7 @@
 {
-  "version": "0.8.23",
+  "version": "0.8.24",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.23.pck",
-  "sha256": "311d7b7a1b484871dc7f9220d07cc8b9be81e9699fe701cdcc9d7e0efe3ae379",
-  "novedades": "Personajes, vecinos y todo el pueblo se ven nuevos: casas, carros, moto, iglesia y tiendas"
+  "archivo": "rapid-delivery-0.8.24.pck",
+  "sha256": "10c45f4481374819932f6d1ea44fb1732c164b2417436b140c07508cb3a4fd3e",
+  "novedades": "Movimientos de verdad, voces y sonidos nuevos, billar contra Linduras, Juan Loco preso, más con Marisol y fachadas nuevas"
 }

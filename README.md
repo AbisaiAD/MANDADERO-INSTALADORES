@@ -6,6 +6,19 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.24
+
+- **Movimientos de verdad.** La gente camina, corre, duerme, come y agarra las cosas con la mano como se debe. También se ve distinto el saludo y los tiros en el futbol, las peleas y zafarte de un ladrón. Ya nadie atraviesa paredes, bancas, postes, puestos ni gente.
+- **Maestro del Paño.** El billar ya se juega bola por bola. Linduras te reta: sobrio no hay quien le gane.
+- **Buen Samaritano 2.** Juan Loco está preso por un robo que no cometió. Junta las pruebas y llévaselas a la policía.
+- **Marisol.** Más que hacer con ella: platicar, regalos, abrazos, tele, bailar, cenar y salir de paseo. Y te llegan muchos menos mensajes al teléfono.
+- **Motos y carro.** Al máximo nivel van más despacio y ya se pueden maniobrar.
+- **Fachadas.** Casas y negocios con fachada nueva y letreros que no se repiten. Las calles de tierra ya no tienen marcas de llantas.
+- **Voces nuevas.** Todos los personajes, clientes y vecinos hablan con voces nuevas, una sola para cada quien. También hay más variedad en las pláticas del póker.
+- **Sonidos.** Motores, claxon, golpes y ambiente nuevos.
+- **Caras.** Se corrigieron las cabezas que salían deformes.
+- **Fotos en las llamadas.** Cuando te llaman sale la foto de quien es, y se queda mientras hablas.
+
 ## Actualización 0.8.23
 
 - **Todos se ven nuevos.** Los personajes y los vecinos cambiaron por completo: caras, ropa, peinados y accesorios distintos.
