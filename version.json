@@ -1,7 +1,7 @@
 {
-  "version": "0.8.24",
+  "version": "0.8.25",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.24.pck",
-  "sha256": "10c45f4481374819932f6d1ea44fb1732c164b2417436b140c07508cb3a4fd3e",
-  "novedades": "Movimientos de verdad, voces y sonidos nuevos, billar contra Linduras, Juan Loco preso, más con Marisol y fachadas nuevas"
+  "archivo": "rapid-delivery-0.8.25.pck",
+  "sha256": "ad6a83b8cce536dcda290809300127d9b66b1b0e4816de474ba0de64dbbbcf34",
+  "novedades": "Dos misiones nuevas: Échame una Mano con Venancio y la cacería del venado con Linduras. Ya puedes llamar a los personajes, manos mejoradas, pelea nueva con el ladrón y pláticas más claras"
 }
