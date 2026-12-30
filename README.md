@@ -6,6 +6,16 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.25
+
+- **Échame una Mano.** Venancio se cayó de la moto y necesita que les des de comer a sus animales.
+- **Cacería del venado.** Misión nueva con Linduras: consigue un rifle prestado y sigan el rastro en el monte.
+- **Llamar.** En el teléfono ya puedes marcarles a los personajes que conoces.
+- **Manos.** Se ven y se mueven mejor con el taco, la resortera, el teléfono, el volante y lo que cargas.
+- **Ladrón y correr.** La pelea se juega igual que las de Barrio Viejo, sin diálogos. La moto se calla al pararte y el aire para correr ahora es un ícono.
+- **Pláticas.** Las opciones para platicar ocupan menos pantalla y son más claras.
+- **Vives solo.** Se quitaron Marisol y el Bosque de los Silbidos.
+
 ## Actualización 0.8.24
 
 - **Movimientos de verdad.** La gente camina, corre, duerme, come y agarra las cosas con la mano como se debe. También se ve distinto el saludo y los tiros en el futbol, las peleas y zafarte de un ladrón. Ya nadie atraviesa paredes, bancas, postes, puestos ni gente.
