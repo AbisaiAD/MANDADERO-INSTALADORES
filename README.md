@@ -6,6 +6,14 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.26
+
+- **Cacería del venado.** Se ve claro qué hacer y hacia dónde ir. Los venados se espantan si caminas de pie o corres cerca.
+- **Sin paredes invisibles.** Se quitaron las del corral de Venancio y el terreno del oeste, y en las salidas del pueblo ya llegas hasta la valla.
+- **Carro.** El motor ya se oye y las manos no se cruzan en el volante.
+- **Billar.** El taco ya no se mueve solo hacia los lados.
+- **Arreglos.** La mano del teléfono ya no tapa la pantalla, la cubeta de Juan Loco y la resortera quedan en su lugar y la ayuda de teclas se lee mejor.
+
 ## Actualización 0.8.25
 
 - **Échame una Mano.** Venancio se cayó de la moto y necesita que les des de comer a sus animales.
