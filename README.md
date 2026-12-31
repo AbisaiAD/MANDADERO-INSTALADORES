@@ -6,6 +6,11 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.28
+
+- Cacería del venado: Linduras va con ropa táctica y su rifle. El venado es más difícil y solo cae de un tiro al pecho.
+- Pesca: Sebastián pesca a tu lado y los pescados cuelgan del anzuelo por la boca.
+
 ## Actualización 0.8.27
 
 - Misión nueva, Reyes del Lago: Sebastián te invita a pescar en el lago.

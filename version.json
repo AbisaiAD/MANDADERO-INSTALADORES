@@ -1,7 +1,7 @@
 {
-  "version": "0.8.27",
+  "version": "0.8.28",
   "motor": 1,
-  "archivo": "rapid-delivery-0.8.27.pck",
-  "sha256": "141fe9f4e977aa9a80597f4edbd05d2026c86976d7aa8c16e7d612c043e8b622",
-  "novedades": "Misión nueva: Reyes del Lago, de pesca con Sebastián. En la cacería, las manos agarran bien el rifle, Linduras te sigue mejor y el monte está verde y con vida"
+  "archivo": "rapid-delivery-0.8.28.pck",
+  "sha256": "f0a1a464d7119061dfce40a5856aa76542845f88e6f5f82d0f0050dfbb4f34bc",
+  "novedades": "Cacería: Linduras va táctico con su rifle y el venado es más difícil, solo cae de un tiro al pecho. Pesca: Sebastián pesca a tu lado y los pescados cuelgan del anzuelo"
 }
