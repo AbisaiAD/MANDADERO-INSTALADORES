@@ -24,6 +24,11 @@ Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descarga
 - **Pláticas.** Las opciones para platicar ocupan menos pantalla y son más claras.
 - **Vives solo.** Se quitaron Marisol y el Bosque de los Silbidos.
 
+## Actualización 0.8.27
+
+- Misión nueva, Reyes del Lago: Sebastián te invita a pescar en el lago.
+- Cacería del venado: las manos agarran bien el rifle, Linduras te sigue de forma natural y el monte está verde y con vida.
+
 ## Actualización 0.8.24
 
 - **Movimientos de verdad.** La gente camina, corre, duerme, come y agarra las cosas con la mano como se debe. También se ve distinto el saludo y los tiros en el futbol, las peleas y zafarte de un ladrón. Ya nadie atraviesa paredes, bancas, postes, puestos ni gente.
