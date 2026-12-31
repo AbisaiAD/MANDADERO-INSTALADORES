@@ -6,6 +6,11 @@ Simulador de reparto en moto por un pueblo.
 
 Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descargan desde el mismo juego.
 
+## Actualización 0.8.27
+
+- Misión nueva, Reyes del Lago: Sebastián te invita a pescar en el lago.
+- Cacería del venado: las manos agarran bien el rifle, Linduras te sigue de forma natural y el monte está verde y con vida.
+
 ## Actualización 0.8.26
 
 - **Cacería del venado.** Se ve claro qué hacer y hacia dónde ir. Los venados se espantan si caminas de pie o corres cerca.
@@ -23,11 +28,6 @@ Descomprime el zip y abre `Rapid Delivery.exe`. Las versiones nuevas se descarga
 - **Ladrón y correr.** La pelea se juega igual que las de Barrio Viejo, sin diálogos. La moto se calla al pararte y el aire para correr ahora es un ícono.
 - **Pláticas.** Las opciones para platicar ocupan menos pantalla y son más claras.
 - **Vives solo.** Se quitaron Marisol y el Bosque de los Silbidos.
-
-## Actualización 0.8.27
-
-- Misión nueva, Reyes del Lago: Sebastián te invita a pescar en el lago.
-- Cacería del venado: las manos agarran bien el rifle, Linduras te sigue de forma natural y el monte está verde y con vida.
 
 ## Actualización 0.8.24
 
